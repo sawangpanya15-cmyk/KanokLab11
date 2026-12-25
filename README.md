@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME: กนกรัตน์ สว่างปัญญา
+# STUDENT ID: 690610740
